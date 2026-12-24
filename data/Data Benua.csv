@@ -1,0 +1,250 @@
+nama_negara,kode_alpha_3,kode_numerik,kode_alpha_2,benua
+Afghanistan,AFG,004,AF,Asia
+Albania,ALB,008,AL,Eropa
+Algeria,DZA,012,DZ,Afrika
+American Samoa,ASM,016,AS,Oseania
+Andorra,AND,020,AD,Eropa
+Angola,AGO,024,AO,Afrika
+Anguilla,AIA,660,AI,Amerika Utara
+Antarctica,ATA,010,AQ,Antartika
+Antigua and Barbuda,ATG,028,AG,Amerika Utara
+Argentina,ARG,032,AR,Amerika Selatan
+Armenia,ARM,051,AM,Asia
+Aruba,ABW,533,AW,Amerika Utara
+Australia,AUS,036,AU,Oseania
+Austria,AUT,040,AT,Eropa
+Azerbaijan,AZE,031,AZ,Asia
+Bahamas,BHS,044,BS,Amerika Utara
+Bahrain,BHR,048,BH,Asia
+Bangladesh,BGD,050,BD,Asia
+Barbados,BRB,052,BB,Amerika Utara
+Belarus,BLR,112,BY,Eropa
+Belgium,BEL,056,BE,Eropa
+Belize,BLZ,084,BZ,Amerika Utara
+Benin,BEN,204,BJ,Afrika
+Bermuda,BMU,060,BM,Amerika Utara
+Bhutan,BTN,064,BT,Asia
+Bolivia,BOL,068,BO,Amerika Selatan
+"Bonaire, Sint Eustatius and Saba",BES,535,BQ,Amerika Utara
+Bosnia and Herzegovina,BIH,070,BA,Eropa
+Botswana,BWA,072,BW,Afrika
+Bouvet Island,BVT,074,BV,Antartika
+Brazil,BRA,076,BR,Amerika Selatan
+British Indian Ocean Territory,IOT,086,IO,Asia
+Brunei Darussalam,BRN,096,BN,Asia
+Bulgaria,BGR,100,BG,Eropa
+Burkina Faso,BFA,854,BF,Afrika
+Burundi,BDI,108,BI,Afrika
+Cabo Verde,CPV,132,CV,Afrika
+Cambodia,KHM,116,KH,Asia
+Cameroon,CMR,120,CM,Afrika
+Canada,CAN,124,CA,Amerika Utara
+Cayman Islands,CYM,136,KY,Amerika Utara
+Central African Republic,CAF,140,CF,Afrika
+Chad,TCD,148,TD,Afrika
+Chile,CHL,152,CL,Amerika Selatan
+China,CHN,156,CN,Asia
+Christmas Island,CXR,162,CX,Oseania
+Cocos (Keeling) Islands,CCK,166,CC,Oseania
+Colombia,COL,170,CO,Amerika Selatan
+Comoros,COM,174,KM,Afrika
+Congo,COG,178,CG,Afrika
+"Congo, The Democratic Republic of the",COD,180,CD,Afrika
+Cook Islands,COK,184,CK,Oseania
+Costa Rica,CRI,188,CR,Amerika Utara
+Croatia,HRV,191,HR,Eropa
+Cuba,CUB,192,CU,Amerika Utara
+Curaçao,CUW,531,CW,Amerika Utara
+Cyprus,CYP,196,CY,Asia
+Czechia,CZE,203,CZ,Eropa
+Côte d'Ivoire,CIV,384,CI,Afrika
+Denmark,DNK,208,DK,Eropa
+Djibouti,DJI,262,DJ,Afrika
+Dominica,DMA,212,DM,Amerika Utara
+Dominican Republic,DOM,214,DO,Amerika Utara
+Ecuador,ECU,218,EC,Amerika Selatan
+Egypt,EGY,818,EG,Afrika
+El Salvador,SLV,222,SV,Amerika Utara
+Equatorial Guinea,GNQ,226,GQ,Afrika
+Eritrea,ERI,232,ER,Afrika
+Estonia,EST,233,EE,Eropa
+Eswatini,SWZ,748,SZ,Afrika
+Ethiopia,ETH,231,ET,Afrika
+Falkland Islands (Malvinas),FLK,238,FK,Amerika Selatan
+Faroe Islands,FRO,234,FO,Eropa
+Fiji,FJI,242,FJ,Oseania
+Finland,FIN,246,FI,Eropa
+France,FRA,250,FR,Eropa
+French Guiana,GUF,254,GF,Amerika Selatan
+French Polynesia,PYF,258,PF,Oseania
+French Southern Territories,ATF,260,TF,Antartika
+Gabon,GAB,266,GA,Afrika
+Gambia,GMB,270,GM,Afrika
+Georgia,GEO,268,GE,Asia
+Germany,DEU,276,DE,Eropa
+Ghana,GHA,288,GH,Afrika
+Gibraltar,GIB,292,GI,Eropa
+Greece,GRC,300,GR,Eropa
+Greenland,GRL,304,GL,Amerika Utara
+Grenada,GRD,308,GD,Amerika Utara
+Guadeloupe,GLP,312,GP,Amerika Utara
+Guam,GUM,316,GU,Oseania
+Guatemala,GTM,320,GT,Amerika Utara
+Guernsey,GGY,831,GG,Eropa
+Guinea,GIN,324,GN,Afrika
+Guinea-Bissau,GNB,624,GW,Afrika
+Guyana,GUY,328,GY,Amerika Selatan
+Haiti,HTI,332,HT,Amerika Utara
+Heard Island and McDonald Islands,HMD,334,HM,Antartika
+Holy See (Vatican City State),VAT,336,VA,Eropa
+Honduras,HND,340,HN,Amerika Utara
+Hong Kong,HKG,344,HK,Asia
+Hungary,HUN,348,HU,Eropa
+Iceland,ISL,352,IS,Eropa
+India,IND,356,IN,Asia
+Indonesia,IDN,360,ID,Asia
+Iran,IRN,364,IR,Asia
+Iraq,IRQ,368,IQ,Asia
+Ireland,IRL,372,IE,Eropa
+Isle of Man,IMN,833,IM,Eropa
+Israel,ISR,376,IL,Asia
+Italy,ITA,380,IT,Eropa
+Jamaica,JAM,388,JM,Amerika Utara
+Japan,JPN,392,JP,Asia
+Jersey,JEY,832,JE,Eropa
+Jordan,JOR,400,JO,Asia
+Kazakhstan,KAZ,398,KZ,Asia
+Kenya,KEN,404,KE,Afrika
+Kiribati,KIR,296,KI,Oseania
+Kuwait,KWT,414,KW,Asia
+Kyrgyzstan,KGZ,417,KG,Asia
+Laos,LAO,418,LA,Asia
+Latvia,LVA,428,LV,Eropa
+Lebanon,LBN,422,LB,Asia
+Lesotho,LSO,426,LS,Afrika
+Liberia,LBR,430,LR,Afrika
+Libya,LBY,434,LY,Afrika
+Liechtenstein,LIE,438,LI,Eropa
+Lithuania,LTU,440,LT,Eropa
+Luxembourg,LUX,442,LU,Eropa
+Macao,MAC,446,MO,Asia
+Madagascar,MDG,450,MG,Afrika
+Malawi,MWI,454,MW,Afrika
+Malaysia,MYS,458,MY,Asia
+Maldives,MDV,462,MV,Asia
+Mali,MLI,466,ML,Afrika
+Malta,MLT,470,MT,Eropa
+Marshall Islands,MHL,584,MH,Oseania
+Martinique,MTQ,474,MQ,Amerika Utara
+Mauritania,MRT,478,MR,Afrika
+Mauritius,MUS,480,MU,Afrika
+Mayotte,MYT,175,YT,Afrika
+Mexico,MEX,484,MX,Amerika Utara
+"Micronesia, Federated States of",FSM,583,FM,Oseania
+Moldova,MDA,498,MD,Eropa
+Monaco,MCO,492,MC,Eropa
+Mongolia,MNG,496,MN,Asia
+Montenegro,MNE,499,ME,Eropa
+Montserrat,MSR,500,MS,Amerika Utara
+Morocco,MAR,504,MA,Afrika
+Mozambique,MOZ,508,MZ,Afrika
+Myanmar,MMR,104,MM,Asia
+Namibia,NAM,516,NA,Afrika
+Nauru,NRU,520,NR,Oseania
+Nepal,NPL,524,NP,Asia
+Netherlands,NLD,528,NL,Eropa
+New Caledonia,NCL,540,NC,Oseania
+New Zealand,NZL,554,NZ,Oseania
+Nicaragua,NIC,558,NI,Amerika Utara
+Niger,NER,562,NE,Afrika
+Nigeria,NGA,566,NG,Afrika
+Niue,NIU,570,NU,Oseania
+Norfolk Island,NFK,574,NF,Oseania
+North Korea,PRK,408,KP,Asia
+North Macedonia,MKD,807,MK,Eropa
+Northern Mariana Islands,MNP,580,MP,Oseania
+Norway,NOR,578,NO,Eropa
+Oman,OMN,512,OM,Asia
+Pakistan,PAK,586,PK,Asia
+Palau,PLW,585,PW,Oseania
+"Palestine, State of",PSE,275,PS,Asia
+Panama,PAN,591,PA,Amerika Utara
+Papua New Guinea,PNG,598,PG,Oseania
+Paraguay,PRY,600,PY,Amerika Selatan
+Peru,PER,604,PE,Amerika Selatan
+Philippines,PHL,608,PH,Asia
+Pitcairn,PCN,612,PN,Oseania
+Poland,POL,616,PL,Eropa
+Portugal,PRT,620,PT,Eropa
+Puerto Rico,PRI,630,PR,Amerika Utara
+Qatar,QAT,634,QA,Asia
+Romania,ROU,642,RO,Eropa
+Russian Federation,RUS,643,RU,Eropa
+Rwanda,RWA,646,RW,Afrika
+Réunion,REU,638,RE,Afrika
+Saint Barthélemy,BLM,652,BL,Amerika Utara
+"Saint Helena, Ascension and Tristan da Cunha",SHN,654,SH,Afrika
+Saint Kitts and Nevis,KNA,659,KN,Amerika Utara
+Saint Lucia,LCA,662,LC,Amerika Utara
+Saint Martin (French part),MAF,663,MF,Amerika Utara
+Saint Pierre and Miquelon,SPM,666,PM,Amerika Utara
+Saint Vincent and the Grenadines,VCT,670,VC,Amerika Utara
+Samoa,WSM,882,WS,Oseania
+San Marino,SMR,674,SM,Eropa
+Sao Tome and Principe,STP,678,ST,Afrika
+Saudi Arabia,SAU,682,SA,Asia
+Senegal,SEN,686,SN,Afrika
+Serbia,SRB,688,RS,Eropa
+Seychelles,SYC,690,SC,Afrika
+Sierra Leone,SLE,694,SL,Afrika
+Singapore,SGP,702,SG,Asia
+Sint Maarten (Dutch part),SXM,534,SX,Amerika Utara
+Slovakia,SVK,703,SK,Eropa
+Slovenia,SVN,705,SI,Eropa
+Solomon Islands,SLB,090,SB,Oseania
+Somalia,SOM,706,SO,Afrika
+South Africa,ZAF,710,ZA,Afrika
+South Georgia and the South Sandwich Islands,SGS,239,GS,Antartika
+South Korea,KOR,410,KR,Asia
+South Sudan,SSD,728,SS,Afrika
+Spain,ESP,724,ES,Eropa
+Sri Lanka,LKA,144,LK,Asia
+Sudan,SDN,729,SD,Afrika
+Suriname,SUR,740,SR,Amerika Selatan
+Svalbard and Jan Mayen,SJM,744,SJ,Eropa
+Sweden,SWE,752,SE,Eropa
+Switzerland,CHE,756,CH,Eropa
+Syria,SYR,760,SY,Asia
+Taiwan,TWN,158,TW,Asia
+Tajikistan,TJK,762,TJ,Asia
+Tanzania,TZA,834,TZ,Afrika
+Thailand,THA,764,TH,Asia
+Timor-Leste,TLS,626,TL,Asia
+Togo,TGO,768,TG,Afrika
+Tokelau,TKL,772,TK,Oseania
+Tonga,TON,776,TO,Oseania
+Trinidad and Tobago,TTO,780,TT,Amerika Utara
+Tunisia,TUN,788,TN,Afrika
+Turkmenistan,TKM,795,TM,Asia
+Turks and Caicos Islands,TCA,796,TC,Amerika Utara
+Tuvalu,TUV,798,TV,Oseania
+Türkiye,TUR,792,TR,Asia
+Uganda,UGA,800,UG,Afrika
+Ukraine,UKR,804,UA,Eropa
+United Arab Emirates,ARE,784,AE,Asia
+United Kingdom,GBR,826,GB,Eropa
+United States,USA,840,US,Amerika Utara
+United States Minor Outlying Islands,UMI,581,UM,Amerika Utara
+Uruguay,URY,858,UY,Amerika Selatan
+Uzbekistan,UZB,860,UZ,Asia
+Vanuatu,VUT,548,VU,Oseania
+Venezuela,VEN,862,VE,Amerika Selatan
+Vietnam,VNM,704,VN,Asia
+"Virgin Islands, British",VGB,092,VG,Amerika Utara
+"Virgin Islands, U.S.",VIR,850,VI,Amerika Utara
+Wallis and Futuna,WLF,876,WF,Oseania
+Western Sahara,ESH,732,EH,Afrika
+Yemen,YEM,887,YE,Asia
+Zambia,ZMB,894,ZM,Afrika
+Zimbabwe,ZWE,716,ZW,Afrika
+Åland Islands,ALA,248,AX,Eropa
