@@ -58,13 +58,13 @@ Open business_sector_to_GDP.ipynb, then select **Restart Kernel** and **Run All*
 
 ## Result
 **Comparison of average GDP and average GDP per capita (10,000 USD threshold)**
-![Analysis of a Country’s GDP, Population, and Economic Structure](dashboard/gdp_vs_gdp_per_capita.png)
+![Analysis of a Country’s GDP, Population, and Economic Structure](assets/gdp_vs_gdp_per_capita.png)
 **The correlation between population growth and GDP growth.**
-![Analysis of a Country’s GDP, Population, and Economic Structure](dashboard/scatter_populasi_gdp.png)
+![Analysis of a Country’s GDP, Population, and Economic Structure](assets/scatter_populasi_gdp.png)
 **Average share of the industrial, agricultural, and service sectors in GDP by continent**
-![Analysis of a Country’s GDP, Population, and Economic Structure](dashboard/top_contributor_continent.png)
+![Analysis of a Country’s GDP, Population, and Economic Structure](assets/top_contributor_continent.png)
 **10 countries with the highest average GDP growth**
-![Analysis of a Country’s GDP, Population, and Economic Structure](dashboard/top10_gdp_growth.png)
+![Analysis of a Country’s GDP, Population, and Economic Structure](assets/top10_gdp_growth.png)
 
 ## Key Findings
 1. The service sector is the largest contributor on every continent, ranging from approximately 51% (Africa) to 66% (North America).
