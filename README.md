@@ -48,6 +48,34 @@ capstone_project_gdp/
 **Tools:**
 Jupyter Notebook (Python)
 
+**Data Cleaning:**
+**1. Membaca dan merapikan format**
+a. Membaca CSV dengan pemisah yang dideteksi otomatis (sep=None) dan koma sebagai desimal.
+b. Menghapus teks dalam kurung siku pada nama kolom dengan regex.
+c. Mengubah kolom tahun menjadi numerik, dengan errors='coerce' agar nilai non-angka menjadi NaN.
+
+**2. Mengubah struktur data GDP per capita**
+a. Mengubah format wide (tahun sebagai kolom) menjadi long dengan melt.
+b. Mengubah Year menjadi integer dan GDP per Capita menjadi numerik.
+c. Mengurutkan per negara dan tahun.
+d. Menghapus baris tanpa GDP per capita, serta kolom Series Name dan Series Code.
+
+**3. Menyiapkan enam dataset pendukung**
+a. Memilih hanya kolom yang dibutuhkan.
+b. Mengubah OBS_VALUE menjadi numerik.
+c. Menyeragamkan nama kolom, misalnya REF_AREA menjadi Country Code.
+d. Mengubah tipe Year dan Total Population menjadi integer.
+
+**4. Menggabungkan dan memeriksa data**
+a. Melakukan left merge berdasarkan kode negara dan tahun (data benua hanya berdasarkan kode negara).
+b. Membandingkan jumlah baris sebelum dan sesudah merge.
+c. Menghitung nilai kosong, termasuk per negara.
+
+**5. Menangani nilai kosong dan memfilter**
+a. Menghapus baris tanpa Industry Value Added,
+b. Membatasi periode ke 2016–2023,
+c. Menghapus semua baris yang masih punya nilai kosong (dropna()).
+
 ## How to Run
 
 ```bash
