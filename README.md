@@ -1,7 +1,7 @@
 # Analysis of a Country’s GDP, Population, and Economic Structure
 Analysis of data for countries around the world using Python: GDP, GDP per capita, population, and the contributions of the industrial, agricultural, and service sectors. Summaries by country cover the 2016–2023 period.
 
-**Read the full case study explanation on Medium: (...)**
+**Read the full case study explanation on Medium: (https://medium.com/@dickyabrians/big-economy-so-what-interpreting-global-economic-data-2016-2023-e88348075091?sharedUserId=dickyabrians)**
 
 ## 📌 Project Background & Objectives
 
