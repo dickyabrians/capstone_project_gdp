@@ -50,32 +50,51 @@ capstone_project_gdp/
 Jupyter Notebook (Python)
 
 **Data Cleaning:**
-**1. Membaca dan merapikan format**
-a. Membaca CSV dengan pemisah yang dideteksi otomatis (sep=None) dan koma sebagai desimal.
-b. Menghapus teks dalam kurung siku pada nama kolom dengan regex.
-c. Mengubah kolom tahun menjadi numerik, dengan errors='coerce' agar nilai non-angka menjadi NaN.
 
-**2. Mengubah struktur data GDP per capita**
-a. Mengubah format wide (tahun sebagai kolom) menjadi long dengan melt.
-b. Mengubah Year menjadi integer dan GDP per Capita menjadi numerik.
-c. Mengurutkan per negara dan tahun.
-d. Menghapus baris tanpa GDP per capita, serta kolom Series Name dan Series Code.
+**1. Reading and Organizing the Formatting.**
 
-**3. Menyiapkan enam dataset pendukung**
-a. Memilih hanya kolom yang dibutuhkan.
-b. Mengubah OBS_VALUE menjadi numerik.
-c. Menyeragamkan nama kolom, misalnya REF_AREA menjadi Country Code.
-d. Mengubah tipe Year dan Total Population menjadi integer.
+a. Reading a CSV with an automatically detected separator (sep=None) and a comma as the decimal separator.
 
-**4. Menggabungkan dan memeriksa data**
-a. Melakukan left merge berdasarkan kode negara dan tahun (data benua hanya berdasarkan kode negara).
-b. Membandingkan jumlah baris sebelum dan sesudah merge.
-c. Menghitung nilai kosong, termasuk per negara.
+b. Removing text within square brackets in column names using regex.
 
-**5. Menangani nilai kosong dan memfilter**
-a. Menghapus baris tanpa Industry Value Added,
-b. Membatasi periode ke 2016–2023,
-c. Menghapus semua baris yang masih punya nilai kosong (dropna()).
+c. Convert the year column to numeric, using errors='coerce' so that non-numeric values ​​become NaN.
+
+**2. Modifying the GDP per Capita Data Structure**
+
+a. Convert from wide format (years as columns) to long format using `melt`.
+
+b. Convert Year to an integer and GDP per Capita to a numeric type.
+
+c. Sort by country and year.
+
+d. Remove rows without GDP per capita, as well as the Series Name and Series Code columns.
+
+
+**3. Preparing Six Supporting Datasets**
+
+a. Selecting only the required columns.
+
+b. Convert OBS_VALUE to numeric.
+
+c. Standardize column names—for example, change REF_AREA to Country Code.
+
+d. Convert the Year and Total Population types to integer.
+
+**4. Combining and Examining Data**
+
+a. Perform a left merge based on country code and year (continent data is based solely on country code).
+
+b. Comparing the number of rows before and after the merge.
+
+c. Counting empty values, including by country.
+
+**5. Handling Null Values ​​and Filtering**
+
+a. Removing rows without Industry Value Added.
+
+b. Limiting the period to 2016–2023.
+
+c. Remove all rows that still contain null values ​​(dropna()).
 
 ## How to Run
 
