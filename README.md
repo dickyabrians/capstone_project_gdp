@@ -49,6 +49,7 @@ capstone_project_gdp/
 **Tools:**
 Jupyter Notebook (Python)
 
+
 **Data Cleaning:**
 
 **1. Reading and Organizing the Formatting.**
@@ -58,6 +59,7 @@ a. Reading a CSV with an automatically detected separator (sep=None) and a comma
 b. Removing text within square brackets in column names using regex.
 
 c. Convert the year column to numeric, using errors='coerce' so that non-numeric values ​​become NaN.
+
 
 **2. Modifying the GDP per Capita Data Structure**
 
@@ -80,6 +82,7 @@ c. Standardize column names—for example, change REF_AREA to Country Code.
 
 d. Convert the Year and Total Population types to integer.
 
+
 **4. Combining and Examining Data**
 
 a. Perform a left merge based on country code and year (continent data is based solely on country code).
@@ -88,6 +91,7 @@ b. Comparing the number of rows before and after the merge.
 
 c. Counting empty values, including by country.
 
+
 **5. Handling Null Values ​​and Filtering**
 
 a. Removing rows without Industry Value Added.
@@ -95,6 +99,7 @@ a. Removing rows without Industry Value Added.
 b. Limiting the period to 2016–2023.
 
 c. Remove all rows that still contain null values ​​(dropna()).
+
 
 ## How to Run
 
