@@ -36,13 +36,13 @@ capstone_project_gdp/
 
 ## 🗃️ Data and Tools
 **Data:**
-1. P_Data_Extract_From_World_Development_Indicators.csv      #GDP per Capita of each Country (per year)
-2. Data Benua.csv                                            #Continent and Country Code 
-3. Total Populasi.csv                                        #Total Population of each Country
-4. GDP.csv                                                   #Gross Domestic Product of each Country
-5. Agriculture Value Added.csv                               #Contribution of Agriculture Sector to GDP 
-6. Industry Value Added.csv                                  #Contribution of Industry Sector to GDP
-7. Service Value Added.csv                                   #Contribution of Service Sector to GDP
+1. **P_Data_Extract_From_World_Development_Indicators.csv**      (GDP per Capita of each Country (per year))
+2. **Data Benua.csv**                                            (Continent and Country Code) 
+3. **Total Populasi.csv**                                        (Total Population of each Country)
+4. **GDP.csv**                                                   (Gross Domestic Product of each Country)
+5. **Agriculture Value Added.csv**                               (Contribution of Agriculture Sector to GDP) 
+6. **Industry Value Added.csv**                                  (Contribution of Industry Sector to GDP)
+7. **Service Value Added.csv**                                   (Contribution of Service Sector to GDP)
 
 **Data Source: World Bank Open Data*
 
